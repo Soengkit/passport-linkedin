@@ -5,10 +5,10 @@
   "keywords": ["passport", "linkedin", "auth", "authn", "authentication", "identity"],
   "repository": {
     "type": "git",
-    "url": "git://github.com/jaredhanson/passport-linkedin.git"
+    "url": "git+https://github.com/jaredhanson/passport-linkedin.git"
   },
   "bugs": {
-    "url": "http://github.com/jaredhanson/passport-linkedin/issues"
+    "url": "https://github.com/jaredhanson/passport-linkedin/issues"
   },
   "author": {
     "name": "Jared Hanson",
